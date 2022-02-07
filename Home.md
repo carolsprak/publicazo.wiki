@@ -1,5 +1,7 @@
 # Documentação do sistema Publicazo
 
+Sistema que permite o anúncio de serviços gerais, onde clientes podem reservar algum dia ou horário. Os serviços realizados podem ser avaliados por clientes ou prestadores de serviço.
+
 Casos de Uso   |
 ------------------------------- |
 [UC001 - Cadastrar usuário](UC001) |
